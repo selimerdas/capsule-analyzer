@@ -29,6 +29,8 @@ pip install "capsule-analyzer[app] @ git+https://github.com/selimerdas/capsule-a
 
 ```bash
 capsule-analyzer app
+# Windows'ta komut bulunamazsa (Scripts klasörü PATH'te değilse):
+python -m capsule_analyzer app
 ```
 
 Açılan sayfada sırasıyla:

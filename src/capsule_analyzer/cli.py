@@ -42,7 +42,16 @@ def _app(a):
               file=sys.stderr)
         return 1
     app = Path(__file__).with_name("app.py")
-    sys.argv = ["streamlit", "run", str(app), "--server.headless", "false"]
+    # skip Streamlit's first-run e-mail prompt (an empty credentials file)
+    cred = Path.home() / ".streamlit" / "credentials.toml"
+    if not cred.exists():
+        try:
+            cred.parent.mkdir(parents=True, exist_ok=True)
+            cred.write_text('[general]\nemail = ""\n', encoding="utf-8")
+        except OSError:
+            pass
+    sys.argv = ["streamlit", "run", str(app), "--server.headless", "false",
+                "--browser.gatherUsageStats", "false"]
     return stcli.main()
 
 

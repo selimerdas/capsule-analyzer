@@ -42,6 +42,8 @@ pip install -e ".[app]"
 
 ```bash
 capsule-analyzer app
+# Windows: if the command is not found (Scripts folder not on PATH)
+python -m capsule_analyzer app
 ```
 
 The steps in the browser are:
