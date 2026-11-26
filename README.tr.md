@@ -20,7 +20,7 @@
 Python 3.9 veya üzeri gerekir.
 
 ```bash
-pip install "capsule-analyzer[app] @ git+https://github.com/<kullanici>/capsule-analyzer"
+pip install "capsule-analyzer[app] @ git+https://github.com/selimerdas/capsule-analyzer"
 ```
 
 ## Kullanım

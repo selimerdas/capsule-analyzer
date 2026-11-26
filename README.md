@@ -25,13 +25,13 @@
 Python 3.9 or newer.
 
 ```bash
-pip install "capsule-analyzer[app] @ git+https://github.com/<user>/capsule-analyzer"
+pip install "capsule-analyzer[app] @ git+https://github.com/selimerdas/capsule-analyzer"
 ```
 
 or, from a local clone:
 
 ```bash
-git clone https://github.com/<user>/capsule-analyzer
+git clone https://github.com/selimerdas/capsule-analyzer
 cd capsule-analyzer
 pip install -e ".[app]"
 ```

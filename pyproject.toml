@@ -9,6 +9,7 @@ description = "Size and sphericity analysis of capsules/beads photographed on mi
 readme = "README.md"
 requires-python = ">=3.9"
 license = { text = "MIT" }
+authors = [{ name = "Selim ERDAŞ" }]
 keywords = ["encapsulation", "alginate beads", "sphericity factor", "image analysis", "particle size"]
 classifiers = [
   "Programming Language :: Python :: 3",
@@ -25,6 +26,9 @@ dependencies = [
   "openpyxl>=3.0",
   "matplotlib>=3.5",
 ]
+
+[project.urls]
+Homepage = "https://github.com/selimerdas/capsule-analyzer"
 
 [project.optional-dependencies]
 app = ["streamlit>=1.50"]

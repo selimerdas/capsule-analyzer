@@ -5,9 +5,9 @@ version: 0.1.0
 date-released: 2026-11-27
 license: MIT
 authors:
-  - family-names: "<SURNAME>"
-    given-names: "<GIVEN NAMES>"
-repository-code: "https://github.com/<user>/capsule-analyzer"
+  - family-names: "ERDAŞ"
+    given-names: "Selim"
+repository-code: "https://github.com/selimerdas/capsule-analyzer"
 keywords:
   - encapsulation
   - alginate beads
