@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "capsule-analyzer: size and sphericity analysis of capsules photographed on graph paper"
+version: 0.1.0
+date-released: 2026-11-27
+license: MIT
+authors:
+  - family-names: "<SURNAME>"
+    given-names: "<GIVEN NAMES>"
+repository-code: "https://github.com/<user>/capsule-analyzer"
+keywords:
+  - encapsulation
+  - alginate beads
+  - sphericity factor
+  - image analysis

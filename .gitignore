@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+.pytest_cache/
+results/
+demo_images/
+*.xlsx
+.DS_Store
+.streamlit/secrets.toml
