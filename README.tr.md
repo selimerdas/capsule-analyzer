@@ -1,5 +1,7 @@
 # capsule-analyzer (Türkçe)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24624997.svg)](https://doi.org/10.5281/zenodo.24624997)
+
 **Milimetrik kağıt üzerinde fotoğraflanmış kapsüllerin/boncukların boyut ve küresellik analizi.**
 
 [English](README.md)
@@ -100,4 +102,10 @@ Her çözünürlükte kapsüllerin tamamı bulunmuştur. Bu sonuçlara göre ön
 - Ölçek referansını kapsüllerle aynı yüksekliğe koyun.
 - Her formülasyondan en az 3 bağımsız parti üretin ve her partiden en az 50 izole kapsül ölçün.
 
-Kaynaklar ve atıf bilgisi için İngilizce [README](README.md) dosyasına bakın.
+## Atıf
+
+Bu yazılımı kullanırsanız lütfen şu şekilde kaynak gösterin:
+
+> Erdaş, S. (2026). *capsule-analyzer: size and sphericity analysis of capsules photographed on graph paper* (Version 0.1.0) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.24624997
+
+GitHub sayfasındaki **Cite this repository** düğmesi aynı kaynağı APA ve BibTeX biçiminde verir. Yöntem kaynakları için İngilizce [README](README.md) dosyasına bakın.

@@ -1,5 +1,7 @@
 # capsule-analyzer
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24624997.svg)](https://doi.org/10.5281/zenodo.24624997)
+
 **Size and sphericity of capsules/beads photographed on millimetre graph paper.**
 
 [Türkçe](README.tr.md) · [tests](.github/workflows/tests.yml)
@@ -129,7 +131,11 @@ For real samples, also validate against reference spheres of known diameter and 
 
 ## Citing
 
-If you use this software, please cite it (see [CITATION.cff](CITATION.cff)) together with the method references below.
+If you use this software, please cite it:
+
+> Erdaş, S. (2026). *capsule-analyzer: size and sphericity analysis of capsules photographed on graph paper* (Version 0.1.0) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.24624997
+
+GitHub's **Cite this repository** button (from [CITATION.cff](CITATION.cff)) gives the same reference in APA and BibTeX. Please also cite the method references below.
 
 ## References
 

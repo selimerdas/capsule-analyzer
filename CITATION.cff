@@ -4,9 +4,14 @@ title: "capsule-analyzer: size and sphericity analysis of capsules photographed 
 version: 0.1.0
 date-released: 2026-11-27
 license: MIT
+doi: 10.5281/zenodo.24624997
 authors:
   - family-names: "ERDAŞ"
     given-names: "Selim"
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.24624997
+    description: "Zenodo archive"
 repository-code: "https://github.com/selimerdas/capsule-analyzer"
 keywords:
   - encapsulation
