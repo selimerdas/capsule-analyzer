@@ -8,9 +8,9 @@ Definitions (see README for references):
 * sphericity factor    SF = (d_max - d_perp) / (d_max + d_perp)   (0 = sphere)
 * sphericity (%)       100 * (1 - SF) = 200 d_perp / (d_max + d_perp)
 * aspect ratio         AR = Feret_max / Feret_min
-* circularity          4 pi A / P^2
+* circularity          4 pi A / P^2   (A: contour polygon area)
 * roundness            4 A / (pi Feret_max^2)
-* solidity             A / A_convex_hull
+* solidity             A / A_convex_hull (both polygon areas, <= 1)
 """
 from __future__ import annotations
 
@@ -48,7 +48,8 @@ def measure(seg: Segmentation, scale: ScaleModel) -> pd.DataFrame:
         hull = cv2.convexHull(c).reshape(-1, 2).astype(float)
         hull_area = cv2.contourArea(hull.astype(np.float32))
         fmax, fmin, dperp, ang = _calipers(hull)
-        area = float(p.area)
+        area = float(p.area)                 # pixel count: used for size
+        c_area = float(cv2.contourArea(c))   # polygon area: same geometry as P and hull
         sf = (fmax - dperp) / (fmax + dperp)
         rows.append({
             "label": p.label,
@@ -64,9 +65,9 @@ def measure(seg: Segmentation, scale: ScaleModel) -> pd.DataFrame:
             "SF": sf,
             "sphericity_pct": 100 * (1 - sf),
             "aspect_ratio": fmax / fmin,
-            "circularity": min(1.0, 4 * np.pi * area / per ** 2) if per > 0 else np.nan,
+            "circularity": min(1.0, 4 * np.pi * c_area / per ** 2) if per > 0 else np.nan,
             "roundness": 4 * area / (np.pi * fmax ** 2),
-            "solidity": area / hull_area if hull_area > 0 else np.nan,
+            "solidity": min(1.0, c_area / hull_area) if hull_area > 0 else np.nan,
             "orientation_deg": ang,
             "diameter_px": np.sqrt(4 * area / np.pi),
         })

@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: "If you use this software, please cite it as below."
 title: "capsule-analyzer: size and sphericity analysis of capsules photographed on graph paper"
-version: 0.1.0
+version: 0.1.1
 date-released: 2026-11-27
 license: MIT
 doi: 10.5281/zenodo.24624997

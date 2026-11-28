@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "capsule-analyzer"
-version = "0.1.0"
+version = "0.1.1"
 description = "Size and sphericity analysis of capsules/beads photographed on millimetre graph paper"
 readme = "README.md"
 requires-python = ">=3.9"

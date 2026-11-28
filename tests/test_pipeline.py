@@ -64,3 +64,10 @@ def test_rotated_grid(angle):
     rot = cv2.warpAffine(img, M, (1300, 1000), borderMode=cv2.BORDER_REFLECT)
     s = detect_scale(rot)
     assert abs(s.mean / 12.5 - 1) < 0.005
+
+
+def test_shape_descriptors_bounded():
+    img, _ = make_image(n=20, px_per_mm=12.5, size=(1200, 900), seed=4)
+    df = analyze_image(img).capsules
+    assert (df.solidity <= 1).all() and (df.circularity <= 1).all()
+    assert (df.SF >= 0).all() and (df.aspect_ratio >= 1).all()
