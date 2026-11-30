@@ -1,20 +1,34 @@
 cff-version: 1.2.0
 message: "If you use this software, please cite it as below."
-title: "capsule-analyzer: size and sphericity analysis of capsules photographed on graph paper"
+type: software
+title: "capsule-analyzer: Size and sphericity analysis of capsules photographed on graph paper"
 version: 0.1.1
-date-released: 2026-11-27
+date-released: 2026-11-28
 license: MIT
 doi: 10.5281/zenodo.24625695
 authors:
-  - family-names: "ERDAŞ"
+  - family-names: "Erdaş"
     given-names: "Selim"
 identifiers:
   - type: doi
     value: 10.5281/zenodo.24625695
-    description: "Zenodo archive"
+    description: "Zenodo archive of version 0.1.1"
 repository-code: "https://github.com/selimerdas/capsule-analyzer"
 keywords:
   - encapsulation
   - alginate beads
   - sphericity factor
   - image analysis
+preferred-citation:
+  type: software
+  title: "capsule-analyzer: Size and sphericity analysis of capsules photographed on graph paper"
+  version: 0.1.1
+  year: 2026
+  authors:
+    - family-names: "Erdaş"
+      given-names: "Selim"
+  publisher:
+    name: "Zenodo"
+  doi: 10.5281/zenodo.24625695
+  url: "https://doi.org/10.5281/zenodo.24625695"
+  license: MIT

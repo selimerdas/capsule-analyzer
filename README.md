@@ -133,7 +133,7 @@ For real samples, also validate against reference spheres of known diameter and 
 
 If you use this software, please cite it:
 
-> Erdaş, S. (2026). *capsule-analyzer: size and sphericity analysis of capsules photographed on graph paper* (Version 0.1.1) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.24625695
+> Erdaş, S. (2026). *capsule-analyzer: Size and sphericity analysis of capsules photographed on graph paper* (Version 0.1.1) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.24625695
 
 GitHub's **Cite this repository** button (from [CITATION.cff](CITATION.cff)) gives the same reference in APA and BibTeX. Please also cite the method references below.
 

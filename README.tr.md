@@ -106,6 +106,6 @@ Her çözünürlükte kapsüllerin tamamı bulunmuştur. Bu sonuçlara göre ön
 
 Bu yazılımı kullanırsanız lütfen şu şekilde kaynak gösterin:
 
-> Erdaş, S. (2026). *capsule-analyzer: size and sphericity analysis of capsules photographed on graph paper* (Version 0.1.1) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.24625695
+> Erdaş, S. (2026). *capsule-analyzer: Size and sphericity analysis of capsules photographed on graph paper* (Version 0.1.1) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.24625695
 
 GitHub sayfasındaki **Cite this repository** düğmesi aynı kaynağı APA ve BibTeX biçiminde verir. Yöntem kaynakları için İngilizce [README](README.md) dosyasına bakın.
