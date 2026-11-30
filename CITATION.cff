@@ -9,6 +9,7 @@ doi: 10.5281/zenodo.24625695
 authors:
   - family-names: "Erdaş"
     given-names: "Selim"
+    orcid: "https://orcid.org/0009-0004-2191-241X"
 identifiers:
   - type: doi
     value: 10.5281/zenodo.24625695
@@ -27,6 +28,7 @@ preferred-citation:
   authors:
     - family-names: "Erdaş"
       given-names: "Selim"
+      orcid: "https://orcid.org/0009-0004-2191-241X"
   publisher:
     name: "Zenodo"
   doi: 10.5281/zenodo.24625695
